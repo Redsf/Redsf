@@ -24,6 +24,23 @@
   <a href="https://n8n.io/creators/redowanfarhan/">n8n creator profile</a>
 </p>
 
+<p align="center">
+  ⭐ <b><a href="https://github.com/Redsf/n8n-workflows">Get 115 ready-to-import n8n workflows</a></b><br/>
+  Free to use. <a href="https://github.com/Redsf">Follow me</a> to see new ones.
+</p>
+
+---
+
+### 🚀 Start here
+
+| You want to | Open this |
+|---|---|
+| Copy a working automation | [n8n-workflows](https://github.com/Redsf/n8n-workflows) |
+| Check a workflow for leaked keys and missing error handling | [n8n-workflow-linter](https://github.com/Redsf/n8n-workflow-linter) |
+| Test an AI agent before your customers do | [agent-evals](https://github.com/Redsf/agent-evals) |
+| Ask an AI assistant why your n8n is failing | [mcp-n8n-ops](https://github.com/Redsf/mcp-n8n-ops) |
+| Host n8n on your own server | [n8n-selfhost-stack](https://github.com/Redsf/n8n-selfhost-stack) |
+
 ---
 
 ### 📈 Selected results
@@ -59,7 +76,7 @@ instrumented by me, the case study says so.
 
 ### 🛠️ Open-source work
 
-**[n8n Workflow Portfolio →](https://github.com/Redsf/n8n-workflows)** — **81 automation workflows**, each in its own folder with a full README: trigger, node-by-node flow, setup, and error handling. Many are the credential-free reference builds of the production systems above. 🏅 **Official n8n creator** — selected workflows are on n8n's marketplace: **[n8n.io/creators/redowanfarhan →](https://n8n.io/creators/redowanfarhan/)**
+**[n8n Workflow Portfolio →](https://github.com/Redsf/n8n-workflows)** — **115 automation workflows**, each in its own folder with a full README: trigger, node-by-node flow, setup, and error handling. Many are the credential-free reference builds of the production systems above. 🏅 **Official n8n creator** — selected workflows are on n8n's marketplace: **[n8n.io/creators/redowanfarhan →](https://n8n.io/creators/redowanfarhan/)**
 
 Building automations is one job. Making them trustworthy is another. These are the tools I built for the second job — all tested, CI-green, and zero-dependency:
 
