@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  ⭐ <b><a href="https://github.com/Redsf/n8n-workflows">Get 91 ready-to-import n8n workflows</a></b><br/>
+  ⭐ <b><a href="https://github.com/Redsf/n8n-workflows">Get 115 ready-to-import n8n workflows</a></b><br/>
   Free to use. <a href="https://github.com/Redsf">Follow me</a> to see new ones.
 </p>
 
@@ -76,7 +76,7 @@ instrumented by me, the case study says so.
 
 ### 🛠️ Open-source work
 
-**[n8n Workflow Portfolio →](https://github.com/Redsf/n8n-workflows)** — **91 automation workflows**, each in its own folder with a full README: trigger, node-by-node flow, setup, and error handling. Many are the credential-free reference builds of the production systems above. 🏅 **Official n8n creator** — selected workflows are on n8n's marketplace: **[n8n.io/creators/redowanfarhan →](https://n8n.io/creators/redowanfarhan/)**
+**[n8n Workflow Portfolio →](https://github.com/Redsf/n8n-workflows)** — **115 automation workflows**, each in its own folder with a full README: trigger, node-by-node flow, setup, and error handling. Many are the credential-free reference builds of the production systems above. 🏅 **Official n8n creator** — selected workflows are on n8n's marketplace: **[n8n.io/creators/redowanfarhan →](https://n8n.io/creators/redowanfarhan/)**
 
 Building automations is one job. Making them trustworthy is another. These are the tools I built for the second job — all tested, CI-green, and zero-dependency:
 
