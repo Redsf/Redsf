@@ -148,10 +148,7 @@ The strategy is where the value is. The build is how I prove it.
 
 ### 🧰 Tech I work with
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg">
-  <img alt="Automation: n8n, MCP, LangChain; AI models: Claude Code, OpenAI, Gemini, Groq, Mistral; Data: Supabase, PostgreSQL, PGVector, Pinecone, Qdrant; Apps: Gmail, Slack, Shopify, Workspace, Notion, Airtable; Code: Python, TypeScript, JavaScript" src="assets/tools-light.svg">
-</picture>
+<img alt="n8n, Python, TypeScript, JavaScript, MCP, LangChain, Claude Code, OpenAI, Gemini, Groq, Mistral, Supabase, PostgreSQL, PGVector, Pinecone, Qdrant, Gmail, Slack, Shopify, Google Workspace, Notion, Airtable" src="assets/tools.svg">
 
 <p align="center">
   📍 Dhaka, Bangladesh · working with clients in the UK, US and EU<br/>
