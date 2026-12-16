@@ -26,6 +26,7 @@
 
 <p align="center">
   ⭐ <b><a href="https://github.com/Redsf/n8n-workflows">Get 115 ready-to-import n8n workflows</a></b><br/>
+  🔎 <a href="https://redsf.github.io/n8n-workflows/">Search them all and copy any workflow in one click</a><br/>
   Free to use. <a href="https://github.com/Redsf">Follow me</a> to see new ones.
 </p>
 
