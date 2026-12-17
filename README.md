@@ -9,7 +9,7 @@
 <p align="center">
   <b>Open to freelance &amp; full-time roles</b><br/><br/>
   <a href="https://redowanfarhan.com/"><img src="https://img.shields.io/badge/Website-E8915A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-  <a href="mailto:redowanfarhan@gmail.com"><img src="https://img.shields.io/badge/Gmail-C5493A?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="mailto:hello@redowanfarhan.com"><img src="https://img.shields.io/badge/Email-C5493A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTk2MCA5NjAgOTYwIj48cGF0aCBmaWxsPSJ3aGl0ZSIgZD0iTTE2MC0xNjBxLTMzIDAtNTYuNS0yMy41VDgwLTI0MHYtNDgwcTAtMzMgMjMuNS01Ni41VDE2MC04MDBoNjQwcTMzIDAgNTYuNSAyMy41VDg4MC03MjB2NDgwcTAgMzMtMjMuNSA1Ni41VDgwMC0xNjBIMTYwWm0zMjAtMjgwTDE2MC02NDB2NDAwaDY0MHYtNDAwTDQ4MC00NDBabTAtODAgMzIwLTIwMEgxNjBsMzIwIDIwMFpNMTYwLTY0MHYtODAgNDgwLTQwMFoiLz48L3N2Zz4%3D" alt="Email"/></a>
   <a href="https://linkedin.com/in/redowan-ahmed-farhan"><img src="https://img.shields.io/badge/LinkedIn-2F6DB5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
   <a href="https://n8n.io/creators/redowanfarhan/"><img src="https://img.shields.io/badge/n8n_Creator-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n creator profile"/></a>
 </p>
@@ -19,6 +19,51 @@
   🔎 <a href="https://redsf.github.io/n8n-workflows/">Search them all and copy any workflow in one click</a><br/>
   Free to use. <a href="https://github.com/Redsf">Follow me</a> to see new ones.
 </p>
+
+---
+
+### 💬 What clients say
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reviews-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/reviews-light.svg">
+  <img alt="Client reviews from Sara Moshtofar (Park Royal Dental Clinic, London), Chris Ortiz (The Little Guy's Heating & Air Conditioning, California), Pierre Hobeika (Omm Restaurant, London), Matthew Skipper (Skippers Estate Agents, Kent) and Akif Aytekin (Toqqa Hair Salon Chelsea, London)" src="assets/reviews-dark.svg" width="100%">
+</picture>
+
+<p align="center"><sub>More on <a href="https://redowanfarhan.com/#reviews-title">redowanfarhan.com</a></sub></p>
+
+---
+
+### 🧩 What I build for clients
+
+AI agents and automations, each one built to take real hours off a real team. Click any name for the full write-up and demo.
+
+| | Product | What it does |
+|---|---|---|
+| 📞 | **[Lia](https://redowanfarhan.com/products/lia/)** · AI voice receptionist | Answers your phone day and night, sells, and books the job. |
+| 🎯 | **[Scout](https://redowanfarhan.com/products/scout/)** · AI sales agent | Finds the right accounts, researches them, writes one honest email each and books the meeting. |
+| 🛟 | **[Vouch](https://redowanfarhan.com/products/vouch/)** · AI support agent | Answers only from your help centre and runs 200 test questions on every change before it ships. |
+| 🛒 | **[Storehand](https://redowanfarhan.com/products/storehand/)** · E-commerce ops agent | Answers order questions, recovers carts, holds risky orders and drafts restocks for Shopify. Refunds wait for your OK. |
+| 🧾 | **[Docket](https://redowanfarhan.com/products/docket/)** · AI invoice agent | Reads invoices from Gmail and Drive, runs nine checks on each, stops the risky ones, sends clean rows to Sheets. |
+| 📝 | **[Relay](https://redowanfarhan.com/products/relay/)** · Multi-agent proposal team | Turns messy call notes into a proposal priced from your own list, checks every line, then hands it to you to approve. |
+| 🐦 | **[Finch](https://redowanfarhan.com/products/finch/)** · Personal AI agent | Runs your inbox, calendar, team and follow-ups, and asks before anything goes out. |
+| 🏮 | **[Lantern](https://redowanfarhan.com/products/lantern/)** · Ask your company | Searches Drive, Notion and Slack and answers with the exact source line. Private files stay private. |
+| 🧲 | **[Lead Intake & Routing](https://redowanfarhan.com/work/lead-intake-routing/)** | Scores every website lead with AI, blocks bots before the CRM, routes hot, warm and cold leads. |
+| 📂 | **[Client Onboarding](https://redowanfarhan.com/work/client-onboarding/)** | On contract signing: folder, welcome email, upload link, and AI that chases missing documents. |
+
+<p align="center"><a href="https://redowanfarhan.com/work/"><b>See all work →</b></a> &nbsp;·&nbsp; <a href="https://redowanfarhan.com/contact/"><b>Start a project →</b></a></p>
+
+---
+
+### 📖 Why I started
+
+I ran ads for e-commerce businesses. The ads brought in buyers, but many texted at night, after the team had gone home, and by morning they'd gone quiet. Slow replies were costing one business nearly **30% of its hot buyers**. So I built an agent that replies in seconds. It helped turn **23% more messages into sales**, and I kept going.
+
+| When | Role | What I did |
+|---|---|---|
+| 2025 – now | Business Development Manager, an AI and automation company | Built an AI phone agent that answers callers day and night and passes urgent calls to the right person. |
+| 2024 – 2025 | Assistant Manager, Finance & Accounts, a government ministry | Replaced spreadsheet payroll with Python scripts; processing time dropped 30%. |
+| 2020 – 2023 | Marketing, one of Bangladesh's largest business groups | Ran and measured multi-channel digital campaigns to improve return on spend. |
 
 ---
 
@@ -94,6 +139,6 @@ The strategy is where the value is. The build is how I prove it.
 <p align="center">
   📍 Dhaka, Bangladesh · working with clients in the UK, US and EU<br/>
   <a href="https://linkedin.com/in/redowan-ahmed-farhan">LinkedIn</a> ·
-  <a href="mailto:redowanfarhan@gmail.com">redowanfarhan@gmail.com</a> ·
+  <a href="mailto:hello@redowanfarhan.com">hello@redowanfarhan.com</a> ·
   <a href="https://n8n.io/creators/redowanfarhan/">n8n creator profile</a>
 </p>
