@@ -7,21 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white" alt="Pinecone"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-</p>
-
-<p align="center">
-  <b>Open to freelance &amp; full-time roles</b><br/>
-  <a href="https://linkedin.com/in/redowan-ahmed-farhan">LinkedIn</a> ·
-  <a href="mailto:redowanfarhan@gmail.com">Email</a> ·
-  <a href="https://redowanfarhan.com/">Website</a> ·
-  <a href="https://n8n.io/creators/redowanfarhan/">n8n creator profile</a>
+  <b>Open to freelance &amp; full-time roles</b><br/><br/>
+  <a href="https://redowanfarhan.com/"><img src="https://img.shields.io/badge/Website-E8915A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="mailto:redowanfarhan@gmail.com"><img src="https://img.shields.io/badge/Gmail-C5493A?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <a href="https://linkedin.com/in/redowan-ahmed-farhan"><img src="https://img.shields.io/badge/LinkedIn-2F6DB5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+  <a href="https://n8n.io/creators/redowanfarhan/"><img src="https://img.shields.io/badge/n8n_Creator-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n creator profile"/></a>
 </p>
 
 <p align="center">
@@ -95,9 +85,11 @@ The strategy is where the value is. The build is how I prove it.
 
 ---
 
-### 🧰 Tech I work with
+<h3 align="center">🧰 Tech I work with</h3>
 
-<img alt="n8n, Python, TypeScript, JavaScript, MCP, LangChain, Claude Code, OpenAI, Gemini, Groq, Mistral, Supabase, PostgreSQL, PGVector, Pinecone, Qdrant, Gmail, Slack, Shopify, Google Workspace, Notion, Airtable" src="assets/tools.svg">
+<p align="center">
+  <img alt="n8n, Python, TypeScript, JavaScript, MCP, LangChain, Claude Code, OpenAI, Gemini, Groq, Mistral, Supabase, PostgreSQL, PGVector, Pinecone, Qdrant, Gmail, Slack, Shopify, Google Workspace, Notion, Airtable" src="assets/tools.svg">
+</p>
 
 <p align="center">
   📍 Dhaka, Bangladesh · working with clients in the UK, US and EU<br/>
