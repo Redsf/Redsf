@@ -20,7 +20,7 @@
   <b>Open to freelance &amp; full-time roles</b><br/>
   <a href="https://linkedin.com/in/redowan-ahmed-farhan">LinkedIn</a> ·
   <a href="mailto:redowanfarhan@gmail.com">Email</a> ·
-  <a href="https://redowanahmed.netlify.app/">Website</a> ·
+  <a href="https://redowanfarhan.com/">Website</a> ·
   <a href="https://n8n.io/creators/redowanfarhan/">n8n creator profile</a>
 </p>
 
@@ -44,40 +44,9 @@
 
 ---
 
-### 📈 Selected results
-
-> Systems I designed, built, and shipped to production. Real tools doing real work — not course demos.
-
-| System | Stack | Outcome |
-|---|---|---|
-| **AI Inbound Voice Agent** · [repo](https://github.com/Redsf/ai-voice-agent-elevenlabs) | n8n · Webhooks · Custom KB | **75%** of calls handled with no human · **−70%** ops cost · 24/7 — [case study →](case-studies/ai-voice-agent-homeware.md) |
-| **Cold Email Automation Engine** · [repo](https://github.com/Redsf/cold-email-outreach-engine) | n8n · Make · CRM | **−87%** manual outreach · 28% open / 8% reply · **10–12 meetings/mo** — [case study →](case-studies/cold-email-engine-saas.md) |
-| **AI Lead Qualification & CRM Sync** | n8n · Apollo · LinkedIn · Slack | **10×** capacity · **500 leads/mo** · **−70%** research time |
-| **Order & Fulfillment Sync** | n8n · Shopify · Courier API · WhatsApp | **1,500+ orders/mo** on autopilot · **−95%** entry errors · 3 hrs/day saved |
-| **Abandoned Cart Recovery Engine** | n8n · Shopify · Email · WhatsApp | **14%** carts recovered · **+9%** monthly revenue · 0 manual follow-up |
-| **AI Applicant Screening Pipeline** | n8n · LLM · Sheets | **200+ CVs/opening** · **−80%** screening time · shortlist in 24 hrs |
-| **Internal Knowledge Chatbot** · [repo](https://github.com/Redsf/rag-internal-knowledge-chatbot) | n8n · Pinecone · Notion · Slack | Onboarding time **−50%** · answers cited to source — [case study →](case-studies/internal-knowledge-chatbot-fintech.md) |
-| **Automated Invoice Processing** · [repo](https://github.com/Redsf/invoice-extraction-ai) | n8n · Gmail · LLM · Postgres · Xero | Month-end close from **3 days → near zero** — [case study →](case-studies/invoice-automation-logistics.md) |
-
-<details>
-<summary><b>How these are measured</b></summary>
-<br/>
-
-Every number above is a before-and-after on the same metric, not an estimate.
-Baseline is captured from the client's own records before anything is built —
-ticket volumes, time logs, close calendars, CRM exports. The after figure comes
-from the same source over a comparable window once the system has been live long
-enough to be representative. Percentages are against that baseline, never against
-an industry benchmark. Where a number is reported by the client rather than
-instrumented by me, the case study says so.
-
-</details>
-
----
-
 ### 🛠️ Open-source work
 
-**[n8n Workflow Portfolio →](https://github.com/Redsf/n8n-workflows)** — **115 automation workflows**, each in its own folder with a full README: trigger, node-by-node flow, setup, and error handling. Many are the credential-free reference builds of the production systems above. 🏅 **Official n8n creator** — selected workflows are on n8n's marketplace: **[n8n.io/creators/redowanfarhan →](https://n8n.io/creators/redowanfarhan/)**
+**[n8n Workflow Portfolio →](https://github.com/Redsf/n8n-workflows)** — **115 automation workflows**, each in its own folder with a full README: trigger, node-by-node flow, setup, and error handling. 🏅 **Official n8n creator** — selected workflows are on n8n's marketplace: **[n8n.io/creators/redowanfarhan →](https://n8n.io/creators/redowanfarhan/)**
 
 Building automations is one job. Making them trustworthy is another. These are the tools I built for the second job — all tested, CI-green, and zero-dependency:
 
@@ -123,26 +92,6 @@ retrieval change:
 What that usually means in practice: **AI agents** (voice and chat, escalating to a human when unsure) · **RAG systems** (grounded in company docs, re-indexed nightly, answers with sources) · **business process automation** (cart recovery, lead routing and CRM sync, order pipelines, invoice extraction, applicant screening).
 
 The strategy is where the value is. The build is how I prove it.
-
----
-
-### 💬 What clients say
-
-> ⭐⭐⭐⭐⭐ **75% inquiries automated**
-> "We were drowning in unanswered enquiries after our Q4 push. Redowan's AI voice agent now handles three quarters of inbound calls end to end, and the handover notes it leaves for my team are honestly better than what we wrote ourselves."
-> — *Oliver Bennett, Ecommerce Director — Homeware Brand, London, UK 🇬🇧*
-
-> ⭐⭐⭐⭐⭐ **28% open rate · 87% time saved**
-> "I've hired three agencies that promised outbound magic and delivered spam. Redowan's cold email engine books us 10 to 12 qualified meetings a month with reply detection and CRM sync baked in. My SDR got a full workday back every week."
-> — *Rachel Donovan, VP Sales — B2B SaaS Platform, Austin, US 🇺🇸*
-
-> ⭐⭐⭐⭐⭐ **Onboarding time cut 50%**
-> "Our internal chatbot answers policy and product questions with source links attached and re-indexes our docs nightly. New-hire onboarding time dropped by half. Delivered in three weeks, exactly as scoped, not a day late."
-> — *Élodie Rousseau, People & Ops Lead — Fintech Company, Lyon, FR 🇫🇷*
-
-> ⭐⭐⭐⭐⭐ **3 days/month of manual work gone**
-> "The invoice pipeline he built, Gmail to extraction to Xero, took our month-end close from three days of manual entry to basically zero. Anything that doesn't match the vendor list gets flagged for my team, so nothing dodgy slips through."
-> — *Daniel Whitmore, Operations Director — Logistics Firm, Manchester, UK 🇬🇧*
 
 ---
 
