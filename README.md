@@ -55,18 +55,6 @@ AI agents and automations, each one built to take real hours off a real team. Cl
 
 ---
 
-### 📖 Why I started
-
-I ran ads for e-commerce businesses. The ads brought in buyers, but many texted at night, after the team had gone home, and by morning they'd gone quiet. Slow replies were costing one business nearly **30% of its hot buyers**. So I built an agent that replies in seconds. It helped turn **23% more messages into sales**, and I kept going.
-
-| When | Role | What I did |
-|---|---|---|
-| 2025 – now | Business Development Manager, an AI and automation company | Built an AI phone agent that answers callers day and night and passes urgent calls to the right person. |
-| 2024 – 2025 | Assistant Manager, Finance & Accounts, a government ministry | Replaced spreadsheet payroll with Python scripts; processing time dropped 30%. |
-| 2020 – 2023 | Marketing, one of Bangladesh's largest business groups | Ran and measured multi-channel digital campaigns to improve return on spend. |
-
----
-
 ### 🚀 Start here
 
 | You want to | Open this |
