@@ -23,13 +23,19 @@
 
 ### 💬 What clients say
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/reviews-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/reviews-light.svg">
-  <img alt="Client reviews from Sara Moshtofar (Park Royal Dental Clinic, London), Chris Ortiz (The Little Guy's Heating & Air Conditioning, California), Pierre Hobeika (Omm Restaurant, London), Matthew Skipper (Skippers Estate Agents, Kent) and Akif Aytekin (Toqqa Hair Salon Chelsea, London)" src="assets/reviews-dark.svg" width="100%">
-</picture>
+<p align="center">
+  <a href="https://redowanfarhan.com/products/lia/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reviews/review-sara-moshtofar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/reviews/review-sara-moshtofar-light.svg"><img alt="Review from Sara Moshtofar, Park Royal Dental Clinic" src="assets/reviews/review-sara-moshtofar-dark.svg" width="100%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://redowanfarhan.com/workflows/seasonal-service-reminders/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reviews/review-chris-ortiz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/reviews/review-chris-ortiz-light.svg"><img alt="Review from Chris Ortiz, The Little Guy's Heating & Air Conditioning" src="assets/reviews/review-chris-ortiz-dark.svg" width="49%"></picture></a>
+  <a href="https://redowanfarhan.com/workflows/restaurant-voice-agent-tools/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reviews/review-pierre-hobeika-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/reviews/review-pierre-hobeika-light.svg"><img alt="Review from Pierre Hobeika, Omm Restaurant" src="assets/reviews/review-pierre-hobeika-dark.svg" width="49%"></picture></a>
+</p>
+<p align="center">
+  <a href="https://redowanfarhan.com/products/lia/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reviews/review-matthew-skipper-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/reviews/review-matthew-skipper-light.svg"><img alt="Review from Matthew Skipper, Skippers Estate Agents" src="assets/reviews/review-matthew-skipper-dark.svg" width="49%"></picture></a>
+  <a href="https://redowanfarhan.com/workflows/instagram-content-planner/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/reviews/review-akif-aytekin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/reviews/review-akif-aytekin-light.svg"><img alt="Review from Akif Aytekin, Toqqa Hair Salon Chelsea" src="assets/reviews/review-akif-aytekin-dark.svg" width="49%"></picture></a>
+</p>
 
-<p align="center"><sub>More on <a href="https://redowanfarhan.com/#reviews-title">redowanfarhan.com</a></sub></p>
+<p align="center"><sub>Click any review to see what I built for that client.</sub></p>
 
 ---
 
